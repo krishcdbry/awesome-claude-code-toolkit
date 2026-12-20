@@ -52,7 +52,7 @@ After cloning, [install a skill](#installing-skills) in your project or use the 
 - [MCP Configs](#mcp-configs) (17)
 - [Contexts](#contexts) (5)
 - [Examples](#examples) (3)
-- [Companion Apps & GUIs](#companion-apps--guis) (122)
+- [Companion Apps & GUIs](#companion-apps--guis) (123)
 - [Ecosystem](#ecosystem) (166)
 - [Setup](#setup)
 - [Resources](#resources) (16)
@@ -1406,6 +1406,7 @@ Notable projects, directories, and resources across the Claude Code ecosystem. G
 | [claude-memory-bridge](https://github.com/LewenW/claude-memory-bridge) | 7 | Cross-project memory sharing via namespaces. Adds a shared layer between global and project-scoped memory so projects selectively share knowledge. MCP server, no database |
 | [gemini-claude-bridge](https://github.com/weijiafu14/gemini-claude-bridge) | 7 | Gemini-to-Claude protocol converter for using Gemini models as Claude Code backend. Fixes 3 LiteLLM bugs |
 | [context-hygiene](https://github.com/epoko77-ai/context-hygiene) | 7 | Read-only Turn-1 context X-ray & 1-command rollback for Claude Code, Codex CLI, and Antigravity. Audits 0-call global skills/agents, heavy plugins, 0-call MCP connectors, and O(N^2) sessions; archives safely with symlink protection; non-blocking H9-01 boundary hook (`calls >= 150` or `ctx >= 350K`). Zero deps, zero LLM calls, MIT. `uvx --from git+https://github.com/epoko77-ai/context-hygiene.git context-hygiene scan --days 30` |
+| [Control Tower](https://github.com/krishcdbry/ControlTower) | 7 | Native macOS menu bar app and `ct` CLI for tracking usage, session/weekly quotas, and estimated API costs across Claude Code, Codex, Cursor, Gemini, Copilot, and Antigravity. Local SQLite history, zero telemetry, no background keychain prompts. FSL-1.1-MIT. |
 | [unity-ai-agent-rules](https://github.com/scoyoc5/unity-ai-agent-rules) | 6 | Rules + AGENTS.md for Claude Code and Cursor in Unity projects. Stops missing `using` lines, made-up APIs, and Unity 6 vs 2022 LTS API mixups. MIT |
 | [getburnd](https://github.com/garvitsurana271/burnd) | 5 | Local-first cost-control CLI. Reads `~/.claude/projects/*.jsonl`, finds 8 cost leak patterns, prints savings estimates, generates shareable report URL. MIT |
 | [claude-token-lens](https://github.com/wassimbensalem/claude-token-lens) | 5 | Real-time token attribution from local Claude Code JSONL sessions — see which tool, agent, MCP server, or skill is burning your quota. Live Ink dashboard, burn rate, ETA, 5h + 7-day tracking, zero telemetry. `npm install -g claude-token-lens` |
